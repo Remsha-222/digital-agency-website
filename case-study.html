@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Case Study — CREOV Demonstration Project</title>
+  <meta name="description" content="A detailed CREOV case study covering objectives, strategy, design process, development approach and final visuals for a fictional demonstration project.">
+  <link rel="canonical" href="https://creov.example.com/case-study.html">
+  <meta name="theme-color" content="#06060c">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CREOV">
+  <meta property="og:title" content="Case Study — CREOV Demonstration Project">
+  <meta property="og:description" content="A detailed CREOV case study covering objectives, strategy, design process, development approach and final visuals for a fictional demonstration project.">
+  <meta property="og:url" content="https://creov.example.com/case-study.html">
+  <meta property="og:image" content="https://creov.example.com/assets/images/og/og-default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <script>
+  /* Apply saved theme before first paint (prevents a theme flash) */
+  (function () {
+    var d = document.documentElement, t = null;
+    try { t = localStorage.getItem("creov-theme"); } catch (e) {}
+    d.dataset.theme = t === "light" || t === "dark" ? t : "dark";
+    try { if (!localStorage.getItem("creov-announce")) d.classList.add("has-announce"); } catch (e) {}
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      d.classList.add("js-anim");
+      setTimeout(function () { if (!window.__creovAnim) d.classList.remove("js-anim"); }, 3000);
+    }
+  })();
+</script>
+  <link rel="preload" href="assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="page-bg" aria-hidden="true"></div>
+  <div data-component="header"><noscript><nav class="noscript-nav" aria-label="Primary"><a href="index.html"><strong>CREOV</strong></a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="pricing.html">Pricing</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav></noscript></div>
+  <main id="main" tabindex="-1">
+
+    <div data-case-study>
+    <section class="page-hero spotlight">
+      <div class="page-hero__orb" aria-hidden="true"></div>
+      <div class="container page-hero__inner">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="portfolio.html">Portfolio</a></li><li><span aria-current="page" data-cs="crumb">Case study</span></li></ol></nav>
+        <span class="eyebrow" data-cs="eyebrow">Case study</span>
+        <h1 data-cs="title">Lumen Atelier</h1>
+        <p class="lead lead--lg" data-cs="summary"></p>
+        <div class="tag-list"><span class="tag tag--demo">Fictional demonstration project</span></div>
+      </div>
+    </section>
+    <section class="section section--flush" aria-label="Project hero image">
+      <div class="container"><div class="cs-hero__media" data-cs="hero" data-reveal="scale"></div>
+        <dl class="cs-facts mt-6" data-cs="facts"></dl></div>
+    </section>
+    <section class="section section--tight" aria-label="Case study details">
+      <div class="container">
+        <div class="cs-block" data-reveal="up"><h2>Project overview</h2><div class="cs-block__body" data-cs="overview"></div></div>
+        <div class="cs-block" data-reveal="up"><h2>Objectives</h2><div class="cs-block__body" data-cs="objectives"></div></div>
+        <div class="cs-block" data-reveal="up"><h2>Project scope</h2><div class="cs-block__body" data-cs="scope"></div></div>
+        <div class="cs-block" data-reveal="up"><h2>Design challenges</h2><div class="cs-block__body" data-cs="challenges"></div></div>
+        <div class="cs-block" data-reveal="up"><h2>Creative strategy</h2><div class="cs-block__body" data-cs="strategy"></div></div>
+        <div class="cs-block" data-reveal="up"><h2>Design process</h2><div class="cs-block__body" data-cs="process"></div></div>
+        <div class="cs-block" data-reveal="up"><h2>Development approach</h2><div class="cs-block__body" data-cs="development"></div></div>
+        <div class="cs-block" data-reveal="up"><h2>Technologies used</h2><div class="cs-block__body" data-cs="tech"></div></div>
+      </div>
+    </section>
+    <section class="section section--alt" aria-labelledby="pres-title">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Presentation</span><h2 id="pres-title">Desktop &amp; mobile.</h2><p class="lead">Key layouts shown across screen sizes. Designs are concept work for a fictional brand.</p></div>
+        <div class="device-showcase">
+          <div data-cs="desktop" data-reveal="up"></div>
+          <div data-cs="mobile" data-reveal="up"></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="visuals-title">
+      <div class="container split split--wide-right">
+        <div class="stack"><span class="eyebrow">Final visuals</span><h2 id="visuals-title">Details &amp; palette.</h2><p class="lead">The colour palette and interface details that define the project’s look and feel.</p>
+          <div class="grid-3 mt-4" data-cs="palette"></div></div>
+        <div class="media media--wide" data-cs="detail" data-reveal="clip"></div>
+      </div>
+    </section>
+    <section class="section section--alt" aria-labelledby="rel-title">
+      <div class="container">
+        <div class="section-head section-head--row"><div><span class="eyebrow">Related projects</span><h2 id="rel-title">Keep exploring.</h2></div><a class="btn btn--ghost" href="portfolio.html">All projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        <div class="project-grid" data-portfolio-grid></div>
+        <nav class="pager mt-7" aria-label="Project navigation" data-cs="pager"></nav>
+      </div>
+    </section>
+    </div>
+    <section class="section section--tight" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band spotlight" data-reveal="scale">
+          <div class="cta-band__bg" aria-hidden="true"><img src="assets/images/abstract/cta-bg.webp" srcset="assets/images/abstract/cta-bg-800.webp 800w, assets/images/abstract/cta-bg.webp 1600w" sizes="100vw" width="1600" height="1000" loading="lazy" decoding="async" alt=""></div>
+          <span class="eyebrow eyebrow--plain"><span class="dot-live" aria-hidden="true"></span>&nbsp;Booking new projects</span>
+          <h2 id="cta-title">Imagine this for your brand.</h2>
+          <p class="lead" style="margin-inline:auto">We’d love to hear what you’re building. Share a few details and we’ll suggest how we could help.</p>
+          <div class="btn-row" style="justify-content:center">
+            <a class="btn btn--primary btn--lg" href="contact.html" data-magnetic>Start a Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="pricing.html">View pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div data-component="footer"></div>
+</body>
+</html>

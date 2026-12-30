@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pricing & Packages — Starter, Professional & Enterprise | CREOV</title>
+  <meta name="description" content="Compare CREOV’s illustrative website packages: Starter, Professional and Enterprise. Scope, deliverables, revisions and pricing FAQs.">
+  <link rel="canonical" href="https://creov.example.com/pricing.html">
+  <meta name="theme-color" content="#06060c">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CREOV">
+  <meta property="og:title" content="Pricing & Packages — Starter, Professional & Enterprise | CREOV">
+  <meta property="og:description" content="Compare CREOV’s illustrative website packages: Starter, Professional and Enterprise. Scope, deliverables, revisions and pricing FAQs.">
+  <meta property="og:url" content="https://creov.example.com/pricing.html">
+  <meta property="og:image" content="https://creov.example.com/assets/images/og/og-default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <script>
+  /* Apply saved theme before first paint (prevents a theme flash) */
+  (function () {
+    var d = document.documentElement, t = null;
+    try { t = localStorage.getItem("creov-theme"); } catch (e) {}
+    d.dataset.theme = t === "light" || t === "dark" ? t : "dark";
+    try { if (!localStorage.getItem("creov-announce")) d.classList.add("has-announce"); } catch (e) {}
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      d.classList.add("js-anim");
+      setTimeout(function () { if (!window.__creovAnim) d.classList.remove("js-anim"); }, 3000);
+    }
+  })();
+</script>
+  <link rel="preload" href="assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://creov.example.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Pricing", "item": "https://creov.example.com/pricing.html"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are these real prices?", "acceptedAnswer": {"@type": "Answer", "text": "These are illustrative sample prices for this demonstration website. A real agency using this template would replace them with its own rates. Final pricing always depends on scope."}}, {"@type": "Question", "name": "What affects the final cost?", "acceptedAnswer": {"@type": "Answer", "text": "The number of unique templates, content and copywriting needs, integrations, e-commerce or app features, 3D or advanced animation, and timeline all influence cost."}}, {"@type": "Question", "name": "Do you offer payment plans?", "acceptedAnswer": {"@type": "Answer", "text": "Projects are typically billed in milestones — for example 40% to start, 30% at design approval and 30% at launch. Monthly retainers are billed in advance."}}, {"@type": "Question", "name": "What does the monthly retainer include?", "acceptedAnswer": {"@type": "Answer", "text": "Retainers provide a set allocation of design, development or marketing time each month for ongoing improvements, new pages, campaigns and support."}}, {"@type": "Question", "name": "Can I upgrade later?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Many clients start with a Starter site and add features, pages or a CMS as they grow. We build with that path in mind."}}, {"@type": "Question", "name": "What isn’t included?", "acceptedAnswer": {"@type": "Answer", "text": "Third-party costs such as hosting, domains, premium plugins, stock assets, fonts and paid advertising spend are billed at cost or paid directly by you."}}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="page-bg" aria-hidden="true"></div>
+  <div data-component="header"><noscript><nav class="noscript-nav" aria-label="Primary"><a href="index.html"><strong>CREOV</strong></a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="pricing.html">Pricing</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav></noscript></div>
+  <main id="main" tabindex="-1">
+
+    <section class="page-hero spotlight center">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container page-hero__inner" style="justify-items:center">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Pricing</span></li></ol></nav>
+        <span class="eyebrow">Packages &amp; pricing</span>
+        <h1 style="max-width:15ch;margin-inline:auto">Transparent packages. <span class="text-grad">Tailored outcomes.</span></h1>
+        <p class="lead lead--lg" style="margin-inline:auto">Choose a starting point that fits your stage. Every proposal is customised after a short discovery call.</p>
+        <div class="pricing-toggle mt-4" role="group" aria-label="Billing type" data-pricing-toggle="main-pricing">
+          <button type="button" data-mode="project" aria-pressed="true">One-off project</button>
+          <button type="button" data-mode="monthly" aria-pressed="false">Monthly retainer</button>
+        </div>
+      </div>
+    </section>
+    <section class="section section--flush" aria-label="Packages">
+      <div class="container">
+        <div class="pricing" id="main-pricing" data-pricing></div>
+        <div class="mt-6" style="max-width:760px;margin-inline:auto"><div class="demo-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><p><strong>Illustrative pricing.</strong> Prices shown are sample figures for this demonstration website and can be customised in <code>data/pricing.js</code> for a real agency. They are not an offer.</p></div></div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="compare-title">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Compare</span><h2 id="compare-title">Package comparison.</h2></div>
+        <div class="compare-wrap" data-reveal="up" tabindex="0" role="region" aria-labelledby="compare-title">
+          <table class="compare">
+            <caption class="sr-only">Comparison of Starter, Professional and Enterprise packages</caption>
+            <thead><tr><th scope="col">Feature</th><th scope="col">Starter</th><th scope="col" class="is-featured">Professional</th><th scope="col">Enterprise</th></tr></thead>
+            <tbody><tr><th scope="row">Pages / scope</th><td>Up to 5</td><td class="is-featured">Up to 15</td><td>Unlimited</td></tr><tr><th scope="row">Timeline</th><td>2–3 weeks</td><td class="is-featured">5–7 weeks</td><td>8–14 weeks</td></tr><tr><th scope="row">Custom responsive design</th><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td><td class="is-featured"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td></tr><tr><th scope="row">UX research & wireframes</th><td><span class="no">—<span class="sr-only">Not included</span></span></td><td class="is-featured"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td></tr><tr><th scope="row">Custom animations & interactions</th><td>Basic</td><td class="is-featured"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td></tr><tr><th scope="row">CMS (pages, blog, portfolio)</th><td><span class="no">—<span class="sr-only">Not included</span></span></td><td class="is-featured"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td></tr><tr><th scope="row">E-commerce or web-app features</th><td><span class="no">—<span class="sr-only">Not included</span></span></td><td class="is-featured">Add-on</td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td></tr><tr><th scope="row">3D / WebGL experiences</th><td><span class="no">—<span class="sr-only">Not included</span></span></td><td class="is-featured">Add-on</td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td></tr><tr><th scope="row">Brand identity or design system</th><td><span class="no">—<span class="sr-only">Not included</span></span></td><td class="is-featured">Add-on</td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td></tr><tr><th scope="row">SEO foundations</th><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td><td class="is-featured"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td></tr><tr><th scope="row">Accessibility & performance audit</th><td><span class="no">—<span class="sr-only">Not included</span></span></td><td class="is-featured"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td></tr><tr><th scope="row">Revisions</th><td>2 rounds</td><td class="is-featured">3 rounds</td><td>Unlimited within scope</td></tr><tr><th scope="row">Post-launch support</th><td>7 days</td><td class="is-featured">30 days</td><td>90 days</td></tr><tr><th scope="row">Dedicated project lead</th><td><span class="no">—<span class="sr-only">Not included</span></span></td><td class="is-featured"><span class="no">—<span class="sr-only">Not included</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span class="sr-only">Included</span></span></td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section class="section section--alt" aria-labelledby="custom-title">
+      <div class="container split">
+        <div class="stack"><span class="eyebrow">Custom projects</span><h2 id="custom-title">Need something different?</h2>
+          <p class="lead">Complex platforms, multi-brand systems, product launches or ongoing partnerships — tell us what you need and we’ll design a package around it.</p>
+          <div class="btn-row mt-4"><a class="btn btn--primary btn--lg" href="contact.html?package=custom#enquiry" data-magnetic>Request a custom quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+        <div class="media media--43" data-reveal="clip"><img src="assets/images/abstract/custom-quote.webp" srcset="assets/images/abstract/custom-quote-800.webp 800w, assets/images/abstract/custom-quote.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" width="1600" height="1200" loading="lazy" decoding="async" alt="Abstract 3D modular blocks assembling into a custom structure"></div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container split split--top">
+        <div class="stack sticky-col"><span class="eyebrow">Pricing FAQ</span><h2 id="faq-title">Questions about cost.</h2><p class="lead">Anything else? <a class="text-link" href="contact.html">Get in touch</a>.</p></div>
+        <div class="accordion" data-accordion="single">
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">Are these real prices?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>These are illustrative sample prices for this demonstration website. A real agency using this template would replace them with its own rates. Final pricing always depends on scope.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">What affects the final cost?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>The number of unique templates, content and copywriting needs, integrations, e-commerce or app features, 3D or advanced animation, and timeline all influence cost.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">Do you offer payment plans?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Projects are typically billed in milestones — for example 40% to start, 30% at design approval and 30% at launch. Monthly retainers are billed in advance.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">What does the monthly retainer include?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Retainers provide a set allocation of design, development or marketing time each month for ongoing improvements, new pages, campaigns and support.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">Can I upgrade later?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Yes. Many clients start with a Starter site and add features, pages or a CMS as they grow. We build with that path in mind.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">What isn’t included?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Third-party costs such as hosting, domains, premium plugins, stock assets, fonts and paid advertising spend are billed at cost or paid directly by you.</p></div></div></div>
+</div>
+      </div>
+    </section>
+    <section class="section section--tight" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band spotlight" data-reveal="scale">
+          <div class="cta-band__bg" aria-hidden="true"><img src="assets/images/abstract/cta-bg.webp" srcset="assets/images/abstract/cta-bg-800.webp 800w, assets/images/abstract/cta-bg.webp 1600w" sizes="100vw" width="1600" height="1000" loading="lazy" decoding="async" alt=""></div>
+          <span class="eyebrow eyebrow--plain"><span class="dot-live" aria-hidden="true"></span>&nbsp;Booking new projects</span>
+          <h2 id="cta-title">Find the right package together.</h2>
+          <p class="lead" style="margin-inline:auto">Book a short discovery call and we’ll recommend the best fit for your goals and budget.</p>
+          <div class="btn-row" style="justify-content:center">
+            <a class="btn btn--primary btn--lg" href="contact.html" data-magnetic>Start a Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="pricing.html">View pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div data-component="footer"></div>
+</body>
+</html>

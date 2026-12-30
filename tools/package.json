@@ -1,0 +1,14 @@
+{
+  "name": "creov-qa",
+  "private": true,
+  "description": "Optional QA tooling for the CREOV website (the site itself has no build step).",
+  "type": "module",
+  "scripts": {
+    "serve": "npx http-server .. -p 8091 -c-1",
+    "qa": "node qa.mjs",
+    "screenshots": "node screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

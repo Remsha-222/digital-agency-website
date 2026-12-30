@@ -1,0 +1,6 @@
+# Replace the domain below with your production domain before launch
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://creov.example.com/sitemap.xml

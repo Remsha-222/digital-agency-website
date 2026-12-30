@@ -1,0 +1,381 @@
+git status<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CREOV — Digital Experience Studio | Web Design, Development & Branding</title>
+  <meta name="description" content="CREOV is a creative digital studio designing and building websites, e-commerce stores, brands and digital products for ambitious companies.">
+  <link rel="canonical" href="https://creov.example.com/">
+  <meta name="theme-color" content="#06060c">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CREOV">
+  <meta property="og:title" content="CREOV — Digital Experience Studio | Web Design, Development & Branding">
+  <meta property="og:description" content="CREOV is a creative digital studio designing and building websites, e-commerce stores, brands and digital products for ambitious companies.">
+  <meta property="og:url" content="https://creov.example.com/">
+  <meta property="og:image" content="https://creov.example.com/assets/images/og/og-default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <script>
+  /* Apply saved theme before first paint (prevents a theme flash) */
+  (function () {
+    var d = document.documentElement, t = null;
+    try { t = localStorage.getItem("creov-theme"); } catch (e) {}
+    d.dataset.theme = t === "light" || t === "dark" ? t : "dark";
+    try { if (!localStorage.getItem("creov-announce")) d.classList.add("has-announce"); } catch (e) {}
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      d.classList.add("js-anim");
+      setTimeout(function () { if (!window.__creovAnim) d.classList.remove("js-anim"); }, 3000);
+    }
+  })();
+</script>
+  <link rel="preload" href="assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
+  <script type="module" src="js/main.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "CREOV", "alternateName": "CREOV Digital Studio", "description": "Fictional creative digital agency created as a portfolio demonstration. Not a registered business.", "url": "https://creov.example.com/", "logo": "https://creov.example.com/assets/logos/creov-logo.svg", "email": "hello@creov.example.com", "knowsAbout": ["Website design", "Web development", "E-commerce", "UI/UX design", "Branding", "SEO"]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does a typical website project take?", "acceptedAnswer": {"@type": "Answer", "text": "Most marketing websites take between three and eight weeks from kickoff to launch, depending on the number of pages, the content readiness and how quickly feedback is shared. Complex e-commerce or web-app projects usually take eight to fourteen weeks. You’ll get a milestone plan before work starts."}}, {"@type": "Question", "name": "What does a project cost?", "acceptedAnswer": {"@type": "Answer", "text": "Every project is scoped individually. Our pricing page shows illustrative starting points for Starter, Professional and Enterprise packages so you can gauge budget before we speak."}}, {"@type": "Question", "name": "Do you work with startups and small businesses?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. CREOV is set up to work with founders, small teams and established companies alike. We adapt the process — a lean sprint for an early-stage startup, a more structured programme for larger organisations."}}, {"@type": "Question", "name": "Will I be able to update the website myself?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We build with maintainable code and, where it makes sense, a content management system. Every project includes handover documentation and a walkthrough so your team can edit pages, add projects and publish articles."}}, {"@type": "Question", "name": "Do you offer support after launch?", "acceptedAnswer": {"@type": "Answer", "text": "Professional and Enterprise packages include post-launch support, and ongoing care plans are available for updates, monitoring and improvements."}}, {"@type": "Question", "name": "Can you improve an existing website instead of starting over?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. We often start with a UX, performance and accessibility audit and recommend whether a targeted redesign or a full rebuild gives you better value."}}]}</script>
+</head>
+<body class="is-home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="page-bg" aria-hidden="true"></div>
+  <div data-component="header"><noscript><nav class="noscript-nav" aria-label="Primary"><a href="index.html"><strong>CREOV</strong></a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="pricing.html">Pricing</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav></noscript></div>
+  <main id="main" tabindex="-1">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero spotlight" aria-labelledby="hero-title">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="hero__canvas" data-three="hero" aria-hidden="true"></div>
+      <div class="hero__fallback" aria-hidden="true"><img data-src="assets/images/abstract/hero-fallback.webp" alt="" width="1600" height="1600"></div>
+      <div class="container--wide">
+        <div class="hero__content">
+          <span class="hero__badge" data-hero-fade><span class="tag tag--accent">Studio</span>Digital experience studio for ambitious brands</span>
+          <h1 class="hero__title" id="hero-title">
+            <span class="line"><span>We craft digital</span></span>
+            <span class="line"><span>experiences</span></span>
+            <span class="line"><span>people <span class="text-grad text-grad--animated">remember.</span></span></span>
+          </h1>
+          <p class="lead lead--lg">CREOV designs and builds brands, websites and digital products for startups, growing businesses and established companies — with strategy, craft and technology working as one.</p>
+          <div class="btn-row" data-hero-fade>
+            <a class="btn btn--primary btn--lg" href="contact.html" data-magnetic>Start a Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="portfolio.html">Explore Our Work</a>
+          </div>
+          <div class="hero__meta" data-hero-fade>
+            <div class="hero__meta-item"><strong>6 disciplines</strong><span>Design · Build · Brand · Growth</span></div>
+            <div class="hero__meta-item"><strong>1 team</strong><span>Strategy to launch, in-house</span></div>
+            <div class="hero__meta-item"><strong>Remote-first</strong><span>Working across time zones</span></div>
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#intro" aria-label="Scroll to introduction"><span>Scroll</span><i></i></a>
+    </section>
+
+    <!-- ============ TRUST / EXPERTISE ============ -->
+    <section class="section--tight" aria-label="Expertise" style="padding-block:2.5rem;border-block:1px solid var(--border)">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Brand Strategy</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>UI/UX Design</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Web Development</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>E-commerce</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Three.js & WebGL</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Design Systems</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>SEO Foundations</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Accessibility</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Performance</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Brand Strategy</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>UI/UX Design</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Web Development</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>E-commerce</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Three.js & WebGL</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Design Systems</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>SEO Foundations</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Accessibility</span><span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.3 2.7L16 12l-2.7 1.3L12 16l-1.3-2.7L8 12l2.7-1.3L12 8Z"/></svg>Performance</span>
+        </div>
+      </div>
+      <p class="sr-only">Expertise: brand strategy, UI/UX design, web development, e-commerce, Three.js and WebGL, design systems, SEO foundations, accessibility and performance.</p>
+    </section>
+
+    <section class="section" aria-labelledby="trust-title">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div><span class="eyebrow">How we earn trust</span><h2 id="trust-title">Commitments, not slogans.</h2></div>
+          <p class="lead">No borrowed logos or inflated numbers — just the standards every CREOV project is built to.</p>
+        </div>
+        <div class="grid-4" data-stagger>
+          <div class="card glow-card"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Accessible by default</h3><p>Semantic markup, keyboard support and colour contrast checked against WCAG 2.2 AA.</p></div>
+          <div class="card glow-card"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span><h3>Performance budgets</h3><p>Every page is designed within agreed weight and speed targets — effects included.</p></div>
+          <div class="card glow-card"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><h3>Fixed milestones</h3><p>A written plan with dates, deliverables and review rounds before any work begins.</p></div>
+          <div class="card glow-card"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/></svg></span><h3>You own everything</h3><p>Code, design files and content are yours, with documentation for your team.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTRO ============ -->
+    <section class="section section--alt spotlight spotlight--soft" id="intro" aria-labelledby="intro-title">
+      <div class="container split split--wide-left">
+        <div class="stack">
+          <span class="eyebrow">About the studio</span>
+          <h2 id="intro-title" class="sr-only">Introducing CREOV</h2>
+          <p class="display" data-split style="font-size:var(--fs-2xl);line-height:1.15;color:var(--text)">We’re a compact team of designers, developers and strategists who believe the best digital work is clear, fast and quietly delightful.</p>
+          <p class="lead">From a first conversation to launch day, you work directly with the people designing and building your project. We combine brand thinking, interface craft and modern engineering — including real-time 3D where it genuinely adds value.</p>
+          <div class="btn-row"><a class="link-arrow" href="about.html">Our story &amp; approach <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+        <div class="media media--tall" data-reveal="clip">
+          <div data-parallax="0.12" style="height:115%;margin-top:-7%"><img src="assets/images/abstract/studio-intro.webp" srcset="assets/images/abstract/studio-intro-800.webp 800w, assets/images/abstract/studio-intro.webp 1200w" sizes="(max-width: 860px) 100vw, 45vw" width="1200" height="1500" loading="lazy" decoding="async" alt="Abstract 3D sculpture of glass and chrome shapes lit in blue and violet, representing CREOV’s creative-technology approach"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div><span class="eyebrow">What we do</span><h2 id="services-title">Six disciplines.<br>One connected team.</h2></div>
+          <a class="btn btn--ghost" href="services.html">All services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="svc-list" data-reveal="up">
+          <div class="svc-row" data-preview="assets/images/services/web-design-800.webp">
+            <span class="svc-row__num">01</span>
+            <h3 class="svc-row__title"><a href="web-design.html">Website Design</a></h3>
+            <p class="svc-row__desc">Distinctive, conversion-focused interfaces with a clear story and confident visual identity.</p>
+            <span class="svc-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+<div class="svc-row" data-preview="assets/images/services/web-development-800.webp">
+            <span class="svc-row__num">02</span>
+            <h3 class="svc-row__title"><a href="web-development.html">Website Development</a></h3>
+            <p class="svc-row__desc">Fast, accessible and maintainable builds — from marketing sites to full web applications.</p>
+            <span class="svc-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+<div class="svc-row" data-preview="assets/images/services/ecommerce-800.webp">
+            <span class="svc-row__num">03</span>
+            <h3 class="svc-row__title"><a href="ecommerce.html">E-commerce Development</a></h3>
+            <p class="svc-row__desc">Storefronts that make discovery effortless and checkout feel invisible.</p>
+            <span class="svc-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+<div class="svc-row" data-preview="assets/images/services/ui-ux-800.webp">
+            <span class="svc-row__num">04</span>
+            <h3 class="svc-row__title"><a href="ui-ux-design.html">UI/UX Design</a></h3>
+            <p class="svc-row__desc">Research-led product design for SaaS dashboards, platforms and apps.</p>
+            <span class="svc-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+<div class="svc-row" data-preview="assets/images/services/branding-800.webp">
+            <span class="svc-row__num">05</span>
+            <h3 class="svc-row__title"><a href="branding.html">Branding & Identity</a></h3>
+            <p class="svc-row__desc">Strategy, logo suites and visual systems that make you recognisable everywhere.</p>
+            <span class="svc-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+<div class="svc-row" data-preview="assets/images/services/digital-marketing-800.webp">
+            <span class="svc-row__num">06</span>
+            <h3 class="svc-row__title"><a href="digital-marketing.html">SEO & Digital Marketing</a></h3>
+            <p class="svc-row__desc">Search foundations, content and campaigns that attract the right people.</p>
+            <span class="svc-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED PROJECTS ============ -->
+    <section class="section section--alt" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div><span class="eyebrow">Selected work</span><h2 id="work-title">Featured projects</h2>
+            <p class="lead">Concept projects created to demonstrate our process and craft. Every brand shown is fictional.</p></div>
+          <a class="btn btn--ghost" href="portfolio.html">View all work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="project-grid" data-portfolio-grid data-only="lumen-atelier,pulseboard,verdant-roast,orbit-notes"></div>
+      </div>
+    </section>
+
+    <!-- ============ WHY CREOV (bento) ============ -->
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Why choose CREOV</span><h2 id="why-title">Senior craft, without the agency layers.</h2></div>
+        <div class="bento" data-stagger>
+          <article class="card glow-card card--image span-4 row-2" data-tilt="4">
+            <div class="bento__media" aria-hidden="true"><img src="assets/images/abstract/why-strategy.webp" srcset="assets/images/abstract/why-strategy-800.webp 800w, assets/images/abstract/why-strategy.webp 1600w" sizes="(max-width: 1100px) 100vw, 66vw" width="1600" height="1000" loading="lazy" decoding="async" alt=""></div>
+            <span class="tag tag--accent" style="width:fit-content">Strategy-first</span>
+            <h3 style="font-size:var(--fs-xl);max-width:20ch">Every pixel traces back to a business goal.</h3>
+            <p style="max-width:52ch">We start with your audience, positioning and success measures. Design and technology decisions are made to serve them — not trends.</p>
+          </article>
+          <article class="card glow-card span-2"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/></svg></span><h3>Direct collaboration</h3><p>Talk to the designers and developers doing the work — no account-manager relay.</p></article>
+          <article class="card glow-card span-2"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg></span><h3>Modern technology</h3><p>GSAP, Three.js and modern CSS, used with performance and accessibility in mind.</p></article>
+          <article class="card glow-card span-3"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Transparent process</h3><p>Weekly preview links, a shared roadmap and clear review rounds. You always know what’s next.</p></article>
+          <article class="card glow-card span-3"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4"/></svg></span><h3>Built to evolve</h3><p>Design systems and documented code make it easy to grow your site after launch.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section section--alt" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div><span class="eyebrow">Work process</span><h2 id="process-title">A clear path from idea to launch.</h2></div>
+          <p class="lead">Five focused phases with agreed deliverables at each step.</p>
+        </div>
+        <div class="process">
+          <div class="process__line" aria-hidden="true"><span></span></div>
+          <div class="process__step"><span class="process__dot">01</span><h3>Discover</h3><p>Workshops, research and goals. We learn your business, audience and constraints.</p></div>
+<div class="process__step"><span class="process__dot">02</span><h3>Define</h3><p>Sitemap, content plan and success measures, agreed in writing before design starts.</p></div>
+<div class="process__step"><span class="process__dot">03</span><h3>Design</h3><p>Wireframes, visual direction and a design system, reviewed in focused rounds.</p></div>
+<div class="process__step"><span class="process__dot">04</span><h3>Develop</h3><p>Clean, accessible, performance-budgeted code with weekly preview links.</p></div>
+<div class="process__step"><span class="process__dot">05</span><h3>Launch & grow</h3><p>QA across devices, launch, training — then measure and improve.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CAPABILITIES ============ -->
+    <section class="section" aria-labelledby="cap-title">
+      <div class="container split split--top">
+        <div class="sticky-col stack">
+          <span class="eyebrow">Creative capabilities</span>
+          <h2 id="cap-title">Everything a modern brand needs online.</h2>
+          <p class="lead">Mix and match capabilities, or let us assemble the right team for your goals.</p>
+          <div class="media media--43 mt-5" data-reveal="clip"><img src="assets/images/abstract/capabilities.webp" srcset="assets/images/abstract/capabilities-800.webp 800w, assets/images/abstract/capabilities.webp 1600w" sizes="(max-width: 860px) 100vw, 45vw" width="1600" height="1200" loading="lazy" decoding="async" alt="Floating abstract 3D shapes representing design, development and growth capabilities"></div>
+        </div>
+        <div>
+          <div class="feature" data-reveal="up"><h3><span class="card__num">01</span>Brand & creative</h3><p>Positioning, naming support, identity systems and campaign creative that feel unmistakably yours.</p><div class="tag-list"><span class="tag">Brand strategy</span><span class="tag">Logo suites</span><span class="tag">Guidelines</span><span class="tag">Art direction</span></div></div><div class="feature" data-reveal="up"><h3><span class="card__num">02</span>Product & interface design</h3><p>User research, information architecture, prototyping and polished interface design.</p><div class="tag-list"><span class="tag">UX research</span><span class="tag">Wireframes</span><span class="tag">Design systems</span><span class="tag">Prototyping</span></div></div><div class="feature" data-reveal="up"><h3><span class="card__num">03</span>Web engineering</h3><p>Semantic, accessible front ends with modern tooling and maintainable architecture.</p><div class="tag-list"><span class="tag">HTML/CSS/JS</span><span class="tag">CMS integration</span><span class="tag">APIs</span><span class="tag">Testing</span></div></div><div class="feature" data-reveal="up"><h3><span class="card__num">04</span>Motion & 3D</h3><p>Purposeful animation and real-time 3D experiences that respect performance.</p><div class="tag-list"><span class="tag">GSAP</span><span class="tag">Three.js / WebGL</span><span class="tag">Micro-interactions</span><span class="tag">Lottie</span></div></div><div class="feature" data-reveal="up"><h3><span class="card__num">05</span>Commerce</h3><p>Storefronts, product storytelling and checkout optimisation.</p><div class="tag-list"><span class="tag">Headless commerce</span><span class="tag">Product pages</span><span class="tag">Checkout UX</span><span class="tag">Payments</span></div></div><div class="feature" data-reveal="up"><h3><span class="card__num">06</span>Growth</h3><p>Technical SEO, content strategy, analytics and conversion improvement.</p><div class="tag-list"><span class="tag">Technical SEO</span><span class="tag">Content</span><span class="tag">Analytics</span><span class="tag">CRO</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="section section--tight" aria-labelledby="stats-title">
+      <div class="container">
+        <h2 class="sr-only" id="stats-title">Studio commitments in numbers</h2>
+        <div class="stats">
+          <div class="stat"><span class="stat__value"><span data-count="24" data-suffix="h">24h</span></span><span class="stat__label">Reply window for new enquiries on business days</span></div>
+          <div class="stat"><span class="stat__value"><span data-count="5">5</span></span><span class="stat__label">Phases in every project, each with clear deliverables</span></div>
+          <div class="stat"><span class="stat__value"><span data-count="30">30</span></span><span class="stat__label">Days of post-launch support in Professional plans</span></div>
+          <div class="stat"><span class="stat__value"><span data-count="100" data-suffix="%">100%</span></span><span class="stat__label">Ownership of code &amp; design files transferred to you</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SELECTED CASE STUDY ============ -->
+    <section class="section section--alt spotlight spotlight--soft" aria-labelledby="case-title">
+      <div class="container">
+        <div class="split split--wide-right">
+          <div class="stack">
+            <span class="eyebrow">Selected case study</span>
+            <h2 id="case-title">Lumen Atelier: editorial commerce without the friction.</h2>
+            <p class="lead">How we imagined a slow-fashion storefront that reads like a magazine and checks out like a utility.</p>
+            <ul class="check-list">
+              <li>Separate “Read” and “Shop” modes connected by a persistent bag</li>
+              <li>Sticky mobile add-to-bag and native size-guide dialog</li>
+              <li>Warm, accessible design system built for seasonal capsules</li>
+            </ul>
+            <div class="tag-list"><span class="tag">E-commerce</span><span class="tag">UI design</span><span class="tag">Development</span><span class="tag tag--demo">Demo project</span></div>
+            <div class="btn-row mt-4"><a class="btn btn--primary" href="case-study.html?project=lumen-atelier">Read the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </div>
+          <a class="media media--zoom" href="case-study.html?project=lumen-atelier" aria-label="Open the Lumen Atelier case study" style="aspect-ratio:16/11" data-img-reveal data-cursor>
+            <img src="assets/images/projects/lumen-atelier-cover.webp" srcset="assets/images/projects/lumen-atelier-cover-800.webp 800w, assets/images/projects/lumen-atelier-cover.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" width="1600" height="1100" loading="lazy" decoding="async" alt="Lumen Atelier fashion e-commerce store shown on a laptop and phone (fictional demonstration project)">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section" aria-labelledby="t-title">
+      <div class="container--narrow">
+        <div class="section-head"><span class="eyebrow">Testimonials</span><h2 id="t-title">What working with us feels like.</h2></div>
+        <div class="quote-slider" data-slider aria-roledescription="carousel" aria-label="Illustrative testimonials">
+          <div class="quote-track" data-testimonials>
+            <figure class="quote is-active" aria-roledescription="slide" aria-label="1 of 3"><span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h4v4c0 3-1.5 5-4 6M15 7h4v4c0 3-1.5 5-4 6"/></svg></span><blockquote>“The team translated a messy brief into a site that finally feels like us. The process was calm, transparent and genuinely collaborative.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">SA</span><span><span class="quote__name">Sample Client A</span><span class="quote__role">Founder, fashion brand (illustrative)</span></span></figcaption></figure>
+            <figure class="quote" aria-roledescription="slide" aria-label="2 of 3"><span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h4v4c0 3-1.5 5-4 6M15 7h4v4c0 3-1.5 5-4 6"/></svg></span><blockquote>“What stood out was the thinking behind every decision. We understood why each section existed, not just how it looked.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">SB</span><span><span class="quote__name">Sample Client B</span><span class="quote__role">Product Lead, SaaS company (illustrative)</span></span></figcaption></figure>
+            <figure class="quote" aria-roledescription="slide" aria-label="3 of 3"><span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h4v4c0 3-1.5 5-4 6M15 7h4v4c0 3-1.5 5-4 6"/></svg></span><blockquote>“Weekly check-ins, clear milestones and no surprises. The handover documentation means our team can update everything ourselves.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">SC</span><span><span class="quote__name">Sample Client C</span><span class="quote__role">Marketing Manager, professional services (illustrative)</span></span></figcaption></figure>
+          </div>
+          <div class="slider-controls">
+            <button class="icon-btn" type="button" data-prev aria-label="Previous testimonial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="icon-btn" type="button" data-next aria-label="Next testimonial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <button class="icon-btn" type="button" data-pause aria-label="Pause testimonials" aria-pressed="false"><svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4h3v16H7zM14 4h3v16h-3z"/></svg><svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v16l13-8L7 4Z"/></svg></button>
+            <div class="slider-dots"></div>
+          </div>
+        </div>
+        <div class="mt-6"><div class="demo-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><p>Illustrative testimonials: these quotes are sample content written to demonstrate the layout. They are not from real clients and should be replaced with genuine, permissioned feedback.</p></div></div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING PREVIEW ============ -->
+    <section class="section section--alt" aria-labelledby="price-title">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div><span class="eyebrow">Pricing</span><h2 id="price-title">Clear packages, flexible scope.</h2>
+            <p class="lead">Illustrative starting prices to help you plan. Every proposal is tailored to your goals.</p></div>
+          <a class="btn btn--ghost" href="pricing.html">Compare packages <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="pricing" id="home-pricing" data-pricing="compact"></div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container split split--top">
+        <div class="stack sticky-col">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title">Questions, answered.</h2>
+          <p class="lead">Can’t find what you’re looking for? We’re happy to help.</p>
+          <div class="btn-row"><a class="btn btn--ghost" href="contact.html">Ask a question <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+        <div class="accordion" data-accordion="single">
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">How long does a typical website project take?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Most marketing websites take between three and eight weeks from kickoff to launch, depending on the number of pages, the content readiness and how quickly feedback is shared. Complex e-commerce or web-app projects usually take eight to fourteen weeks. You’ll get a milestone plan before work starts.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">What does a project cost?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Every project is scoped individually. Our <a class="text-link" href="pricing.html">pricing page</a> shows illustrative starting points for Starter, Professional and Enterprise packages so you can gauge budget before we speak.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">Do you work with startups and small businesses?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Yes. CREOV is set up to work with founders, small teams and established companies alike. We adapt the process — a lean sprint for an early-stage startup, a more structured programme for larger organisations.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">Will I be able to update the website myself?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Yes. We build with maintainable code and, where it makes sense, a content management system. Every project includes handover documentation and a walkthrough so your team can edit pages, add projects and publish articles.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">Do you offer support after launch?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Professional and Enterprise packages include post-launch support, and ongoing care plans are available for updates, monitoring and improvements.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">Can you improve an existing website instead of starting over?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Absolutely. We often start with a UX, performance and accessibility audit and recommend whether a targeted redesign or a full rebuild gives you better value.</p></div></div></div>
+</div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="nl-title">
+      <div class="container">
+        <div class="newsletter spotlight spotlight--soft" data-reveal="up">
+          <div class="stack">
+            <span class="eyebrow">The CREOV Brief</span>
+            <h2 id="nl-title" style="font-size:var(--fs-xl)">Monthly notes on design, build &amp; growth.</h2>
+            <p>One email a month with practical ideas on web design, branding and digital products. No spam, no selling your data.</p>
+          </div>
+          <form class="newsletter__form" data-newsletter novalidate aria-labelledby="nl-title" name="newsletter">
+            <div class="field">
+              <label class="sr-only" for="nl-email">Email address</label>
+              <div class="newsletter__row">
+                <input class="input" id="nl-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required aria-describedby="nl-email-error">
+                <button class="btn btn--primary" type="submit">Subscribe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              </div>
+              <span class="field__error" id="nl-email-error"></span>
+            </div>
+            <div class="field">
+              <label class="checkbox"><input type="checkbox" name="consent" required aria-describedby="nl-consent-error"><span>I agree to receive the newsletter and accept the <a class="text-link" href="privacy-policy.html">privacy policy</a>.</span></label>
+              <span class="field__error" id="nl-consent-error"></span>
+            </div>
+            <input class="honeypot" type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="field__hint" data-newsletter-mode></p>
+            <div data-form-status></div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="section section--tight" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band spotlight" data-reveal="scale">
+          <div class="cta-band__bg" aria-hidden="true"><img src="assets/images/abstract/cta-bg.webp" srcset="assets/images/abstract/cta-bg-800.webp 800w, assets/images/abstract/cta-bg.webp 1600w" sizes="100vw" width="1600" height="1000" loading="lazy" decoding="async" alt=""></div>
+          <span class="eyebrow eyebrow--plain"><span class="dot-live" aria-hidden="true"></span>&nbsp;Booking new projects</span>
+          <h2 id="cta-title">Let’s build something remarkable.</h2>
+          <p class="lead" style="margin-inline:auto">Tell us where you are and where you want to be. We’ll reply within one business day with next steps — no obligation.</p>
+          <div class="btn-row" style="justify-content:center">
+            <a class="btn btn--primary btn--lg" href="contact.html" data-magnetic>Start a Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="pricing.html">View pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div data-component="footer"></div>
+</body>
+</html>

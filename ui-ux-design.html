@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>UI/UX Design — Research-Led Product Design for Apps & SaaS | CREOV</title>
+  <meta name="description" content="UI/UX design for SaaS products, dashboards, platforms and apps. User research, information architecture, prototyping and design systems by CREOV.">
+  <link rel="canonical" href="https://creov.example.com/ui-ux-design.html">
+  <meta name="theme-color" content="#06060c">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CREOV">
+  <meta property="og:title" content="UI/UX Design — Research-Led Product Design for Apps & SaaS | CREOV">
+  <meta property="og:description" content="UI/UX design for SaaS products, dashboards, platforms and apps. User research, information architecture, prototyping and design systems by CREOV.">
+  <meta property="og:url" content="https://creov.example.com/ui-ux-design.html">
+  <meta property="og:image" content="https://creov.example.com/assets/images/og/og-default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <script>
+  /* Apply saved theme before first paint (prevents a theme flash) */
+  (function () {
+    var d = document.documentElement, t = null;
+    try { t = localStorage.getItem("creov-theme"); } catch (e) {}
+    d.dataset.theme = t === "light" || t === "dark" ? t : "dark";
+    try { if (!localStorage.getItem("creov-announce")) d.classList.add("has-announce"); } catch (e) {}
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      d.classList.add("js-anim");
+      setTimeout(function () { if (!window.__creovAnim) d.classList.remove("js-anim"); }, 3000);
+    }
+  })();
+</script>
+  <link rel="preload" href="assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://creov.example.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://creov.example.com/services.html"}, {"@type": "ListItem", "position": 3, "name": "UI/UX Design", "item": "https://creov.example.com/ui-ux-design.html"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do we need user research?", "acceptedAnswer": {"@type": "Answer", "text": "Even a small amount helps. We scale research to your budget — from a few interviews and analytics review to full studies — so decisions are grounded in evidence."}}, {"@type": "Question", "name": "Can you work with our product team?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We often embed with in-house product managers and engineers, joining your rituals and tools."}}, {"@type": "Question", "name": "Do you design for mobile apps?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we design for iOS, Android and responsive web, following each platform’s conventions where appropriate."}}, {"@type": "Question", "name": "What do developers receive?", "acceptedAnswer": {"@type": "Answer", "text": "Developers get a documented Figma design system, annotated screens, interaction specs and, optionally, coded components."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "UI/UX Design", "description": "We research, structure and design digital products — dashboards, platforms and apps — so complex tasks feel simple and every interaction earns its place.", "provider": {"@type": "Organization", "name": "CREOV (fictional demonstration brand)"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="page-bg" aria-hidden="true"></div>
+  <div data-component="header"><noscript><nav class="noscript-nav" aria-label="Primary"><a href="index.html"><strong>CREOV</strong></a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="pricing.html">Pricing</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav></noscript></div>
+  <main id="main" tabindex="-1">
+<section class="page-hero spotlight center" style="--glow-1:#8a5cff40"><div class="grid-bg" aria-hidden="true"></div><div class="container page-hero__inner" style="justify-items:center">
+          <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><span aria-current="page">UI/UX Design</span></li></ol></nav><span class="eyebrow">Service · UI/UX Design</span><h1 style="max-width:18ch;margin-inline:auto">Products people understand the first time they use them.</h1><p class="lead lead--lg" style="margin-inline:auto">We research, structure and design digital products — dashboards, platforms and apps — so complex tasks feel simple and every interaction earns its place.</p>
+          <div class="btn-row" style="justify-content:center"><a class="btn btn--primary btn--lg" href="contact.html?service=ui-ux#enquiry" data-magnetic>Start a Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--ghost btn--lg" href="#process">See our process</a></div>
+          <div class="media mt-6 float float--slow" data-reveal="scale" style="width:min(820px,100%);aspect-ratio:16/9"><img src="assets/images/services/ui-ux.webp" srcset="assets/images/services/ui-ux-800.webp 800w, assets/images/services/ui-ux.webp 1600w" sizes="(max-width: 860px) 100vw, 820px" width="1600" height="1200" fetchpriority="high" decoding="async" alt="Abstract 3D artwork representing ui/ux design"></div></div></section>
+
+    <section class="section" aria-labelledby="intro-title">
+      <div class="container split split--top">
+        <div class="stack"><span class="eyebrow">Introduction</span><h2 id="intro-title">Good UX is invisible. Bad UX is expensive.</h2></div>
+        <div class="stack"><p class="lead">Confusing interfaces create support tickets, churn and lost revenue. Our UI/UX process combines lightweight research with rapid prototyping to test ideas before they’re built. The result is a product that’s easier to use, easier to sell and easier to extend — backed by a design system your engineers will love.</p>
+          <div class="media media--wide" data-reveal="clip"><img src="assets/images/services/ui-ux-detail.webp" srcset="assets/images/services/ui-ux-detail-800.webp 800w, assets/images/services/ui-ux-detail.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" width="1600" height="1000" loading="lazy" decoding="async" alt="Detail render illustrating ui/ux design work"></div></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Key features</span><h2 id="features-title">What’s included in our ui/ux design service.</h2></div>
+        <div class="grid-3" data-stagger><article class="card glow-card" data-tilt="5"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/></svg></span><h3>User research</h3><p>Interviews, surveys and analytics to understand real needs.</p></article><article class="card glow-card" data-tilt="5"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span><h3>Information architecture</h3><p>Navigation and content structures that match mental models.</p></article><article class="card glow-card" data-tilt="5"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16l-1 4Z"/><path d="m14 7 3 3"/></svg></span><h3>Interaction design</h3><p>Flows and states for every scenario, including errors and empty states.</p></article><article class="card glow-card" data-tilt="5"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Usability testing</h3><p>Prototype tests that reveal friction before development.</p></article><article class="card glow-card" data-tilt="5"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/></svg></span><h3>Interface design</h3><p>Clean, consistent UI with accessible colour and type.</p></article><article class="card glow-card" data-tilt="5"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg></span><h3>Design systems</h3><p>Tokens, components and documentation for scale.</p></article></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="deliver-title">
+      <div class="container split split--top">
+        <div class="stack sticky-col">
+          <span class="eyebrow">Deliverables</span><h2 id="deliver-title">What you’ll receive.</h2>
+          <p class="lead">Clear, documented outputs at every stage — yours to keep.</p>
+          <ul class="check-list mt-4"><li>Research summary & personas</li><li>User flows & journey maps</li><li>Wireframes & interactive prototypes</li><li>High-fidelity UI for all key screens</li><li>Usability test report</li><li>Design system in Figma</li></ul>
+        </div>
+        <div>
+          <div class="stack mb-6"><span class="eyebrow">Business benefits</span><h2 class="sr-only">Business benefits</h2></div>
+          <div class="big-list"><div class="big-list__item" data-reveal="up"><span class="big-list__num text-grad">01</span><h3>Adoption</h3><p>Users reach value faster, so they stay longer.</p></div><div class="big-list__item" data-reveal="up"><span class="big-list__num text-grad">02</span><h3>Efficiency</h3><p>Fewer support requests and less onboarding effort.</p></div><div class="big-list__item" data-reveal="up"><span class="big-list__num text-grad">03</span><h3>Speed</h3><p>A design system accelerates every future feature.</p></div><div class="big-list__item" data-reveal="up"><span class="big-list__num text-grad">04</span><h3>Alignment</h3><p>Shared research keeps teams focused on real problems.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head section-head--row"><div><span class="eyebrow">Process</span><h2 id="process-title">How we work.</h2></div><p class="lead">A proven five-step workflow tailored to ui/ux design.</p></div>
+        <div class="process"><div class="process__line" aria-hidden="true"><span></span></div><div class="process__step"><span class="process__dot">01</span><h3>Research</h3><p>Stakeholder and user insights.</p></div><div class="process__step"><span class="process__dot">02</span><h3>Define</h3><p>Problems, priorities and success metrics.</p></div><div class="process__step"><span class="process__dot">03</span><h3>Ideate</h3><p>Flows, sketches and wireframes.</p></div><div class="process__step"><span class="process__dot">04</span><h3>Prototype & test</h3><p>Interactive prototypes tested with users.</p></div><div class="process__step"><span class="process__dot">05</span><h3>Design & document</h3><p>Final UI and design system.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tools-title">
+      <div class="container split">
+        <div class="stack"><span class="eyebrow">Technologies &amp; tools</span><h2 id="tools-title">The right tools for the job.</h2><p class="lead">We choose tools for reliability and long-term maintainability — not hype. Tool names are listed for reference only and do not imply partnership or endorsement.</p></div>
+        <div class="tool-grid" data-stagger><span class="tool"><i aria-hidden="true"></i>Figma</span><span class="tool"><i aria-hidden="true"></i>FigJam</span><span class="tool"><i aria-hidden="true"></i>Maze</span><span class="tool"><i aria-hidden="true"></i>Hotjar</span><span class="tool"><i aria-hidden="true"></i>Notion</span><span class="tool"><i aria-hidden="true"></i>Storybook</span></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="related-title">
+      <div class="container">
+        <div class="section-head section-head--row"><div><span class="eyebrow">Related projects</span><h2 id="related-title">Demonstration work in ui/ux design.</h2></div><a class="btn btn--ghost" href="portfolio.html?filter=ui-ux">More projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        <div class="project-grid" data-portfolio-grid data-filter="ui-ux" data-limit="2"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container split split--top">
+        <div class="stack sticky-col"><span class="eyebrow">FAQ</span><h2 id="faq-title">UI/UX Design questions.</h2><p class="lead">Still unsure? <a class="text-link" href="contact.html">Ask us directly</a>.</p></div>
+        <div class="accordion" data-accordion="single">
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">Do we need user research?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Even a small amount helps. We scale research to your budget — from a few interviews and analytics review to full studies — so decisions are grounded in evidence.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">Can you work with our product team?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Yes. We often embed with in-house product managers and engineers, joining your rituals and tools.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">Do you design for mobile apps?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Yes, we design for iOS, Android and responsive web, following each platform’s conventions where appropriate.</p></div></div></div>
+<div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false">What do developers receive?<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel"><div><p>Developers get a documented Figma design system, annotated screens, interaction specs and, optionally, coded components.</p></div></div></div>
+</div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band spotlight" data-reveal="scale">
+          <div class="cta-band__bg" aria-hidden="true"><img src="assets/images/abstract/cta-bg.webp" srcset="assets/images/abstract/cta-bg-800.webp 800w, assets/images/abstract/cta-bg.webp 1600w" sizes="100vw" width="1600" height="1000" loading="lazy" decoding="async" alt=""></div>
+          <span class="eyebrow eyebrow--plain"><span class="dot-live" aria-hidden="true"></span>&nbsp;Booking new projects</span>
+          <h2 id="cta-title">Ready to talk UI/UX?</h2>
+          <p class="lead" style="margin-inline:auto">Tell us where you are and where you want to be. We’ll reply within one business day with next steps — no obligation.</p>
+          <div class="btn-row" style="justify-content:center">
+            <a class="btn btn--primary btn--lg" href="contact.html?service=ui-ux#enquiry" data-magnetic>Start a Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="pricing.html">View pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div data-component="footer"></div>
+</body>
+</html>

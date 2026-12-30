@@ -1,0 +1,43 @@
+/* ==========================================================================
+   CREOV — Keyframes & motion helpers
+   GSAP drives scroll animations (js/animations.js). These classes provide
+   the initial states so content never flashes before animating, and a
+   full fallback when JS/GSAP is unavailable or motion is reduced.
+   ========================================================================== */
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes scrollcue { 0% { top: -40%; } 60%, 100% { top: 110%; } }
+@keyframes toastin { from { opacity: 0; transform: translateY(10px); } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+@keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(212, 255, 63, 0.35); } 100% { box-shadow: 0 0 0 12px rgba(212, 255, 63, 0); } }
+@keyframes gradient-shift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+
+.float { animation: float 6s var(--ease-in-out) infinite; }
+.float--slow { animation-duration: 9s; }
+.dot-live { animation: pulse-ring 2s ease-out infinite; }
+.text-grad--animated { background-size: 200% 200%; animation: gradient-shift 8s ease infinite; }
+
+/* Initial states — only applied once JS confirms animations will run */
+.js-anim [data-reveal] { opacity: 0; }
+.js-anim [data-reveal="up"] { transform: translateY(40px); }
+.js-anim [data-reveal="fade"] { transform: none; }
+.js-anim [data-reveal="scale"] { transform: scale(0.94); }
+.js-anim [data-reveal="clip"] { clip-path: inset(0 0 100% 0); opacity: 1; }
+.js-anim [data-stagger] > * { opacity: 0; transform: translateY(30px); }
+.js-anim .hero__title .line > span { transform: translateY(110%); }
+.js-anim [data-split] .word { display: inline-block; opacity: 0.15; }
+
+/* Reduced motion: show everything, stop decorative loops */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .js-anim [data-reveal], .js-anim [data-stagger] > *, .js-anim .hero__title .line > span, .js-anim [data-split] .word {
+    opacity: 1 !important; transform: none !important; clip-path: none !important;
+  }
+  .marquee__track { animation: none; }
+}
